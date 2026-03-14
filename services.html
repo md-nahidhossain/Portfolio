@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services - MD NAHID HOSSAN</title>
+    <link rel="stylesheet" href="static/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <a href="index.html" class="logo">N</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn-contact">Contact Us</a></li>
+      </ul>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <h1>My Services</h1>
+      <p>
+        Professional web development and design services tailored to your needs
+      </p>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+      <div class="section-title">
+        <h2>What I Offer</h2>
+        <p>
+          Comprehensive web solutions to help your business thrive in the
+          digital world
+        </p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>Web Development</h3>
+          <p>
+            Custom websites built with modern technologies like Python, Django,
+            React, and Next.js for optimal performance and scalability.
+          </p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-paint-roller"></i>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>
+            Beautiful, intuitive user interfaces that provide seamless user
+            experiences and engage your target audience.
+          </p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-shopping-cart"></i>
+          </div>
+          <h3>E-Commerce Solutions</h3>
+          <p>
+            Full-featured online stores with secure payment gateways, inventory
+            management, and responsive design.
+          </p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Responsive Design</h3>
+          <p>
+            Websites that adapt perfectly to any screen size, from desktop
+            computers to mobile phones.
+          </p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-wordpress"></i>
+          </div>
+          <h3>CMS Development</h3>
+          <p>
+            Content management systems that make it easy for you to update and
+            manage your website content.
+          </p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-search"></i>
+          </div>
+          <h3>SEO Optimization</h3>
+          <p>
+            Search engine optimization to improve your website's visibility and
+            ranking in search results.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Carousel Section -->
+    <section class="reviews-section">
+      <div class="section-title">
+        <h2>Client Reviews</h2>
+        <p>What my clients say about my work</p>
+      </div>
+      <div class="carousel-container">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="review-card">
+            <div class="review-image">
+              <img src="static/images/nahid.png" alt="Client Photo" />
+            </div>
+            <p>
+              "Excellent work! The website exceeded my expectations. Very
+              professional and delivered on time."
+            </p>
+            <h4>John Smith</h4>
+            <span>CEO, Luminous Centre</span>
+          </div>
+          <div class="review-card">
+            <div class="review-image">
+              <img src="static/images/nahid.png" alt="Client Photo" />
+            </div>
+            <p>
+              "Amazing developer! Very responsive and understood all my
+              requirements perfectly. Highly recommended!"
+            </p>
+            <h4>Sarah Johnson</h4>
+            <span>Director, Indian Book Shop</span>
+          </div>
+          <div class="review-card">
+            <div class="review-image">
+              <img src="static/images/nahid.png" alt="Client Photo" />
+            </div>
+            <p>
+              "Great experience working together. The e-commerce site has
+              significantly increased our sales!"
+            </p>
+            <h4>Michael Brown</h4>
+            <span>Owner, Zamzam Mushroom</span>
+          </div>
+        </div>
+        <div class="carousel-dots">
+          <span class="dot active" onclick="currentSlide(1)"></span>
+          <span class="dot" onclick="currentSlide(2)"></span>
+          <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Happy Clients Section -->
+    <section class="happy-clients">
+      <div class="section-title">
+        <h2>Happy Clients</h2>
+        <p>Trusted by businesses across various industries</p>
+      </div>
+      <div class="clients-grid">
+        <div class="client-card">
+          <div class="client-number">50+</div>
+          <div class="client-label">Happy Clients</div>
+        </div>
+        <div class="client-card">
+          <div class="client-number">100+</div>
+          <div class="client-label">Projects Completed</div>
+        </div>
+        <div class="client-card">
+          <div class="client-number">5+</div>
+          <div class="client-label">Years Experience</div>
+        </div>
+        <div class="client-card">
+          <div class="client-number">24/7</div>
+          <div class="client-label">Support Available</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ratings Section -->
+    <section class="ratings-section">
+      <div class="section-title">
+        <h2>Task Ratings</h2>
+        <p>Client satisfaction ratings for different service categories</p>
+      </div>
+      <div class="ratings-grid">
+        <div class="rating-card">
+          <div class="rating-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h3>Web Development</h3>
+          <p>5.0/5.0 Rating</p>
+        </div>
+        <div class="rating-card">
+          <div class="rating-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>4.9/5.0 Rating</p>
+        </div>
+        <div class="rating-card">
+          <div class="rating-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <h3>Customer Support</h3>
+          <p>4.8/5.0 Rating</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h3>N</h3>
+            <p>
+              Professional Web Developer & Designer creating stunning digital
+              experiences.
+            </p>
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="services.html">Web Development</a></li>
+              <li><a href="services.html">UI/UX Design</a></li>
+              <li><a href="services.html">E-Commerce</a></li>
+              <li><a href="services.html">Mobile Apps</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Contact Info</h4>
+            <ul>
+              <li><a href="tel:01571305777">01571305777</a></li>
+              <li>
+                <a href="mailto:mdnahidhossan86@gmail.com"
+                  >mdnahidhossan86@gmail.com</a
+                >
+              </li>
+              <li><a href="#">Bangladesh</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 MD NAHID HOSSAN. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      let slideIndex = 1;
+      showSlides(slideIndex);
+
+      function currentSlide(n) {
+        showSlides((slideIndex = n));
+      }
+
+      function showSlides(n) {
+        let i;
+        let slides = document.getElementsByClassName("review-card");
+        let dots = document.getElementsByClassName("dot");
+
+        if (n > slides.length) {
+          slideIndex = 1;
+        }
+        if (n < 1) {
+          slideIndex = slides.length;
+        }
+
+        for (i = 0; i < slides.length; i++) {
+          slides[i].style.display = "none";
+        }
+        for (i = 0; i < dots.length; i++) {
+          dots[i].className = dots[i].className.replace(" active", "");
+        }
+
+        slides[slideIndex - 1].style.display = "block";
+        dots[slideIndex - 1].className += " active";
+      }
+
+      // Auto slide
+      setInterval(function () {
+        slideIndex++;
+        showSlides(slideIndex);
+      }, 5000);
+
+      function toggleMenu() {
+        const navLinks = document.querySelector(".nav-links");
+        navLinks.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
